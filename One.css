@@ -1,0 +1,15 @@
+p{
+    color:red;
+}
+/* class '.',id '#' */
+.Adithya{
+    color:gold;
+}
+.Adithya:hover{
+    color:black;
+    background-color:blue;
+}
+#Thanmai{
+    color:aquamarine;
+    background-color:azure;
+}

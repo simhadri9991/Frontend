@@ -1,0 +1,7 @@
+CSS - Cascading style sheets
+Style, Alignment, cascading stylesheet
+CSS Types :-
+
+Inline
+Internal
+External

@@ -1,0 +1,24 @@
+TIM BERNERS LEE - HTML 1991 - HTML VERSION 5
+HAKON WIUM LIE - CSS 1996 - VERSION 3
+JAVASCRIPT - BRENDAN EICH 1995 - VERSION ES6
+BOOTSTRAP - TWITTER - VERSION 5
+REACT JAVASCRIPT - JORDAN WALKE 2013 SPA
+GIT AND GITHUB COLLABORATION 
+VERCEL - DEPLOYMENT
+
+#To creata a HTML file .html is the extension. 
+#In each and every folder the first file name it should be index.html
+
+Structure of HTML : -
+
+<!DOCTYPE html>				#Document type HTML knowing the browser
+<html lang="en">					#Root element 
+<head>							#Mention the title
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device=width,initial - scale=1.0">		 #Helps in opening differ devices to adjust the website
+	<title>Document</title>			#Title of the website
+</head>
+<body>							#Total information of a website
+
+</body>
+</html? 
